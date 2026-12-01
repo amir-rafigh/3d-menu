@@ -1,0 +1,708 @@
+.lab {
+  --sheet: #111821;
+  --panel: #18212b;
+  --board: #0d141b;
+  --line: #314252;
+  --text: #e9f3f7;
+  --quiet: #a5bac7;
+  --cyan: #62e1e3;
+  --magenta: #f391df;
+  min-height: 100dvh;
+  padding: clamp(1rem, 4.5vw, 4rem);
+  background: var(--sheet);
+  color: var(--text);
+  color-scheme: dark;
+}
+
+.shell {
+  max-width: 1192px;
+  margin-inline: auto;
+}
+
+.header,
+.panelHeader,
+.panelFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.header {
+  padding-block-end: 1.125rem;
+  margin-block-end: 1rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.navigation {
+  display: flex;
+  gap: 0.5rem;
+  margin-block-end: clamp(1.5rem, 3vw, 2.75rem);
+  border-block-end: 1px solid var(--line);
+}
+
+.navLink {
+  padding: 0.8rem 1.1rem;
+  border-block-end: 2px solid transparent;
+  color: var(--quiet);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navLink:hover,
+.navLink[aria-current="page"] {
+  border-block-end-color: var(--cyan);
+  color: var(--text);
+  background: var(--panel);
+}
+
+.navLink:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.garmarrodi {
+  --cad-background: #212830;
+  --font-montserrat-face: Arial;
+}
+
+.planHeading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1.25rem;
+}
+
+.planHeading h1 {
+  margin: 0;
+  font-family: var(--font-montserrat-face), sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: start;
+}
+
+.planHeading p {
+  margin: 0.35rem 0 0;
+  color: var(--quiet);
+  font-size: 0.9rem;
+}
+
+.planSheet {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.planSheet .panelFooter {
+  flex-wrap: wrap;
+}
+
+.cadFigure {
+  margin: 0;
+}
+
+.cadViewport {
+  min-width: 0;
+  direction: ltr;
+  border-block: 1px solid var(--line);
+  background: var(--cad-background);
+}
+
+.cadDrawing {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin-inline: auto;
+  padding: clamp(0.5rem, 1.5vw, 1.25rem);
+}
+
+.parametricControls {
+  display: grid;
+  gap: 1.25rem;
+  margin-block-end: 1.5rem;
+  padding: clamp(0.85rem, 2vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.parameterFields {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.entranceChoices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 1rem;
+  border: 0;
+  border-block-end: 1px solid var(--line);
+}
+
+.entranceChoices legend {
+  margin-block-end: 0.75rem;
+  font-weight: 700;
+}
+
+.entranceChoices label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.entranceChoices input {
+  accent-color: var(--cyan);
+}
+
+.entranceNote {
+  margin-block: 0.8rem 0;
+  color: var(--quiet);
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+
+.fieldSuggestion {
+  margin: 0.4rem 0 0;
+  color: var(--cyan);
+  font-size: 0.75rem;
+  line-height: 1.9;
+}
+
+.validationSummary {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #825759;
+  border-radius: 5px;
+  background: var(--board);
+  overflow-wrap: anywhere;
+}
+
+.validationSummary h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.validationSummary ul {
+  margin: 0 0 1rem;
+  padding-inline-start: 1.25rem;
+  color: #ffb3b8;
+  font-size: 0.8rem;
+  line-height: 2;
+}
+
+.validationSummary p {
+  margin-block: 0.75rem;
+  color: var(--quiet);
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+
+.suggestionValues {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+
+.suggestionValues > div {
+  padding: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.suggestionValues dd {
+  margin: 0.35rem 0 0;
+  color: var(--cyan);
+  font-family: "Cascadia Mono", Consolas, monospace;
+  text-align: start;
+}
+
+.parameterFields legend {
+  margin-block-end: 1rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.parameterGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.parameterGrid .field label {
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+
+.parameterGrid .inputGroup span {
+  padding-inline: 0.5rem;
+  font-size: 0.68rem;
+}
+
+.mechanicalDetails {
+  border-block-start: 1px solid var(--line);
+}
+
+.mechanicalDetails summary {
+  padding-block: 1rem;
+  cursor: pointer;
+  color: var(--quiet);
+  font-size: 0.875rem;
+}
+
+.parameterActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.parameterActions .process {
+  margin: 0;
+  padding-inline: 1.25rem;
+}
+
+.parameterActions p {
+  flex: 1 1 16rem;
+  margin: 0;
+  color: var(--quiet);
+  font-size: 0.8rem;
+  line-height: 1.9;
+}
+
+.referenceReset {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.referenceReset:hover {
+  background: var(--board);
+}
+
+.referenceReset:focus-visible,
+.mechanicalDetails summary:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.cadDimension {
+  fill: none;
+  stroke: #edf0f3;
+  stroke-width: 1;
+}
+
+.cadDimension line {
+  vector-effect: non-scaling-stroke;
+}
+
+.cadDimensionLabel {
+  fill: #edf0f3;
+  stroke: var(--cad-background);
+  stroke-width: 20;
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-size: 58px;
+  font-weight: 400;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.coordinateMarker {
+  fill: var(--quiet);
+  font-family: "Cascadia Mono", Consolas, monospace;
+  font-size: 44px;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.coordinateMarker path {
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.cadDrawing svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(72dvh, calc(100dvh - 10rem - var(--cad-bottom-inset, 0px)));
+  direction: ltr;
+}
+
+.planDimensions {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1px;
+  margin: 1rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--line);
+}
+
+.planDimensions > div {
+  padding: 0.85rem;
+  background: var(--panel);
+}
+
+.planDimensions dt {
+  color: var(--quiet);
+  font-size: 0.75rem;
+}
+
+.planDimensions dd {
+  margin: 0.5rem 0 0;
+  font-family: "Cascadia Mono", Consolas, monospace;
+  font-size: clamp(0.85rem, 1.3vw, 1rem);
+  text-align: end;
+  white-space: nowrap;
+}
+
+.identity,
+.panelHeader h2,
+.units {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.identity {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.identity svg,
+.panelHeader svg {
+  flex: none;
+  color: var(--cyan);
+}
+
+.badge {
+  flex: none;
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--quiet);
+  font-size: 0.75rem;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(15rem, 0.35fr) minmax(0, 0.65fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.controls {
+  min-width: 0;
+  padding-block-start: clamp(0.25rem, 2vw, 1.5rem);
+}
+
+.controls h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.65rem, 3.2vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.controls > p {
+  margin: 0;
+  color: var(--quiet);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  margin-block-start: 1.6rem;
+}
+
+.shaftFields,
+.cabinFields {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.shaftFields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cabinFields {
+  min-width: 0;
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.cabinFields legend {
+  padding-inline: 0.3rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.cabinFields > p {
+  margin: 0;
+  color: var(--quiet);
+  font-size: 0.75rem;
+  line-height: 1.7;
+}
+
+.field {
+  min-width: 0;
+}
+
+.field label {
+  display: block;
+  margin-block-end: 0.45rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.fieldCode {
+  margin-inline-start: 0.3rem;
+  color: var(--magenta);
+  font-family: "Cascadia Mono", Consolas, monospace;
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--board);
+}
+
+.inputGroup:focus-within {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.inputGroup:has(input[aria-invalid="true"]) {
+  border-color: #ff959c;
+}
+
+.inputGroup input {
+  order: 1;
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.inputGroup input::placeholder {
+  color: var(--quiet);
+  opacity: 0.75;
+}
+
+.inputGroup span {
+  flex: none;
+  padding-inline: 0.75rem;
+  border-inline-end: 1px solid var(--line);
+  color: var(--quiet);
+  font-size: 0.75rem;
+}
+
+.error {
+  margin: 0.4rem 0 0;
+  color: #ffb3b8;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.process {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3rem;
+  margin-block-start: 0.35rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: 5px;
+  background: var(--cyan);
+  color: var(--board);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.process:hover:not(:disabled) {
+  background: #9bf1f1;
+}
+
+.process:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.process:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.panel {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.panelHeader,
+.panelFooter {
+  padding: 0.7rem 0.85rem;
+  font-size: 0.75rem;
+}
+
+.panelHeader h2 {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.mono,
+.dimensionText,
+.axes text {
+  font-family: "Cascadia Mono", Consolas, monospace;
+}
+
+.mono,
+.units {
+  color: var(--quiet);
+}
+
+.viewport {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  border-block: 1px solid var(--line);
+  background-color: var(--board);
+  background-image:
+    linear-gradient(to right, #263744 1px, transparent 1px),
+    linear-gradient(to bottom, #263744 1px, transparent 1px),
+    linear-gradient(to right, #192733 1px, transparent 1px),
+    linear-gradient(to bottom, #192733 1px, transparent 1px);
+  background-size: 80px 80px, 80px 80px, 16px 16px, 16px 16px;
+  background-position: center;
+}
+
+.drawing {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  direction: ltr;
+}
+
+.outline {
+  fill: color-mix(in srgb, var(--cyan) 8%, var(--board));
+  stroke: var(--cyan);
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+.cabinOutline,
+.door {
+  fill: none;
+  stroke: var(--magenta);
+  stroke-width: 1.25;
+}
+
+.door {
+  stroke-width: 2;
+}
+
+.dimensionLines,
+.axes path {
+  fill: none;
+  stroke: var(--quiet);
+  stroke-width: 1;
+}
+
+.dimensionText,
+.axes text {
+  fill: var(--text);
+  font-size: 14px;
+}
+
+.dimensionText {
+  paint-order: stroke fill;
+  stroke: var(--board);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--board);
+  color: var(--quiet);
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.empty svg {
+  color: var(--cyan);
+}
+
+.axes {
+  position: absolute;
+  inset: auto auto 0.65rem 0.65rem;
+  width: clamp(36px, 6vw, 56px);
+  direction: ltr;
+  pointer-events: none;
+}
+
+.axes text {
+  fill: var(--quiet);
+  font-size: 10px;
+}
+
+@media (max-width: 767px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .planDimensions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .parameterGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+

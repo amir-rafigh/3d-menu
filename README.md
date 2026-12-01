@@ -6,6 +6,9 @@ React, TypeScript, Tailwind CSS, GSAP, and `@gsap/react`.
 ## Routes and scope
 
 - `/`: minimal project identifier.
+- `/robolift`: standalone elevator drawing demo; use
+  `/robolift?drawing=garmarrodi` for the parametric single/tunnel plan.
+  See [the drawing demo guide](docs/robolift-demo.md).
 - `/baklava`: Gholivand's Persian, RTL animated menu (Phase 3).
 - `/casaitaly`: Casa Italy's Persian, RTL pizza menu demo with seven transparent
   product cutouts, category filters, and the shared animated curved carousel.
