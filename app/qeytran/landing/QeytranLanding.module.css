@@ -1,4 +1,5 @@
 .page{--wine:#793a40;--deep:#4e252b;--copper:#b17c57;--cream:#f6f0e7;--muted:#927b70;direction:rtl;background:var(--cream);color:var(--deep);font-family:var(--font-vazirmatn),sans-serif;overflow:clip}
+.page{padding-bottom:calc(102px + env(safe-area-inset-bottom,0px))}
 .teaser{max-width:1440px;margin:0 auto;background:var(--deep)}
 .teaserVideo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#24191a;color-scheme:dark;direction:ltr}
 .teaserCaption{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px 35px;color:#edcfb3;font-size:12px}

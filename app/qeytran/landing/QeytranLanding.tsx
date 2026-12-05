@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import styles from "./QeytranLanding.module.css";
 import RestaurantTeaser from "./RestaurantTeaser";
+import BottomNavigation from "./BottomNavigation";
 
 const plates = [
   { category: "چلوکباب", title: "سلطانی؛ یک قرار باشکوه.", image: "soltani", number: "۰۱", english: "CHARCOAL & TRADITION", text: "برگ لطیف و کوبیدهٔ زغالی، کنار برنجی که عطر زعفرانش زودتر از خودش به میز می‌رسد.", ingredients: ["راستهٔ گوساله", "کوبیدهٔ زغالی", "چلو ایرانی"], price: "۶۸۵٬۰۰۰" },
@@ -71,5 +72,6 @@ export default function QeytranLanding() {
     </main>
 
     <footer className={styles.footer}><div className={styles.footerTop}><a href="#qeytran-top">قیطران<span lang="en">PERSIAN SOUL. CONTEMPORARY TASTE.</span></a><Link href="/qeytran">هنوز انتخاب نکردی؟<b>بریم سراغ منو <Arrow /></b></Link></div><div className={styles.footerBottom}><span>تمام اطلاعات این صفحه نمونه و برای ارائهٔ دمو هستند.</span><a href="#qeytran-top">برگشت به بالا ↑</a></div></footer>
+    <BottomNavigation />
   </div>;
 }
