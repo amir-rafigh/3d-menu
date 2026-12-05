@@ -9,3 +9,5 @@ Input images 1–5 map to joojeh, soltani, royal, barg and bakhtiari respectivel
 Optimized with FFmpeg libwebp, quality 85, compression level 6, maximum 900 × 900, preserving alpha. The original files remain untouched. Menu information is demonstration data.
 
 The landing page's `landing-hero.webp` is an optimized WebP copy of supplied photograph 1, including its original restaurant background, resized to 1400 pixels wide at quality 85. It is used in the restaurant story section.
+
+`restaurant-teaser.mp4` is the full user-provided Saba Restaurant promotional video, transcoded to 1280 × 720 H.264 (CRF 25, yuv420p), AAC audio at 96 kb/s, with MP4 fast-start for web playback. The original remains untouched. `restaurant-teaser-poster.webp` is its frame at 8 seconds, optimized at quality 85. The landing caption identifies the video as a reference for the demo.

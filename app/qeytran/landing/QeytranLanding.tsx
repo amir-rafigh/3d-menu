@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import styles from "./QeytranLanding.module.css";
+import RestaurantTeaser from "./RestaurantTeaser";
 
 const plates = [
   { category: "چلوکباب", title: "سلطانی؛ یک قرار باشکوه.", image: "soltani", number: "۰۱", english: "CHARCOAL & TRADITION", text: "برگ لطیف و کوبیدهٔ زغالی، کنار برنجی که عطر زعفرانش زودتر از خودش به میز می‌رسد.", ingredients: ["راستهٔ گوساله", "کوبیدهٔ زغالی", "چلو ایرانی"], price: "۶۸۵٬۰۰۰" },
@@ -38,6 +39,7 @@ export default function QeytranLanding() {
     </header>
 
     <main id="main">
+      <RestaurantTeaser />
       <section className={styles.hero} aria-labelledby="hero-title">
         <div className={styles.heroTopline}><span>آشپزخانهٔ ایرانی قیطران</span><span lang="en" dir="ltr">TEHRAN / SOHREVARDI</span></div>
         <div className={styles.heroGrid}>
