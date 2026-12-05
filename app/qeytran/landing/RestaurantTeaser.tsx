@@ -40,6 +40,6 @@ export default function RestaurantTeaser() {
       مرورگر شما پخش ویدئو را پشتیبانی نمی‌کند. <a href="/brands/qeytran/restaurant-teaser.mp4">دریافت ویدئو</a>
     </video>
     {failed && <p className={styles.teaserError} role="status">پخش ویدئو ممکن نشد. <a href="/brands/qeytran/restaurant-teaser.mp4">باز کردن فایل ویدئو</a></p>}
-    <div className={styles.teaserCaption}><span>یک دقیقه، حال‌وهوای میزبانی.</span><small>ویدئوی مرجع برای ارائهٔ دمو · تیزر رستوران صبا</small></div>
+    <div className={styles.teaserCaption}><span>چند لحظه، حال‌وهوای میزبانی.</span><small>ویدئوی مرجع برای ارائهٔ دمو · تیزر رستوران صبا</small></div>
   </section>;
 }
